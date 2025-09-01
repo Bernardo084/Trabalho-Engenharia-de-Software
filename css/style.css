@@ -1,0 +1,260 @@
+/*Estilos globais para todos os elementos*/
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;;
+}
+/*Variáveis de cores para fácil manutenção*/
+:root{
+    --primaria: #ffffff;
+    --secundaria: rgb(77, 77, 77);
+    --claro : #ffecf7;
+    --escuro: #0e0e0e;
+    --maisescuro: #0c0c0c;
+
+}
+/*Cor de fundo principal*/
+body{
+    background-color: var(--escuro);
+}
+/*Estilos para a barra de navegação*/
+nav{   
+    display: flex;   
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    height: 80px;
+    background-color: var(--maisescuro);
+    z-index: 100;
+    padding: 10px;
+    font-weight: 500;
+}
+/*Logo dentro do nav*/
+nav img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+/*Estilo de base para todas as seções do site*/
+.base{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/*Estilo para os botões*/
+button{
+    width: 120px;
+    height: 35px;
+    background-color: var(--escuro);
+    color: var(--primaria);
+    border: none;
+    border-radius: 20px;
+    margin-top: 30px;
+    transition: background-color 0.5s, transform 0.3s;
+}
+button:hover{
+    background-color: var(--secundaria);
+    transform: scale(1.1);
+}
+/*Estilização do menu*/
+#menu{
+    display: flex;
+    list-style: none;
+    align-items: center;
+    margin: 0 auto;
+}
+/*Estilização dos links dentro do menu*/
+#menu a{
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;    
+    color: var(--escuro);
+    background-color: var(--primaria);
+    box-shadow: 0px 0px 20px var(--secundaria);
+    margin: 20px;
+    width: 100px;
+    height: 35px;
+    line-height: 35px;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: background-color 0.5s, box-shadow 0.5s, transform 0.3s;
+}
+#menu a:hover{
+    color: var(--primaria);
+    background-color: var(--secundaria);
+    box-shadow: 0px 0px 20px var(--secundaria);
+    transform: scale(1.1);
+}
+/*Sessão de apresentação*/
+#inicio-espaco{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 0 auto;
+    width: 60%;
+    max-height: 700px; 
+    margin: 20px;
+    background-color: var(--primaria);   
+    padding: 50px;
+    border: #ffecf7 solid 1px;
+    border-radius: 40px;
+    text-align: center;
+}
+/*Estilização da imagem do desenvolvedor na seção de "Início"*/
+#inicio-espaco img{
+    width: 150px;
+    border-radius: 50%;
+    margin: 20px;
+}
+#inicio-espaco h1{
+    font-weight: 700;
+    font-size: 24px;
+}
+#inicio-espaco h2{
+    font-weight: 500;
+    font-size: 20px;
+    color: var(--secundaria);
+}
+/*Estilização da seção "Sobre Mim"*/
+#sobre-espaco{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 0 auto;
+    width: 60%;
+    max-height: 700px; 
+    background-color: var(--primaria);   
+    padding: 50px;
+    border: #ffecf7 solid 1px;
+    border-radius: 40px;
+    text-align: center;
+}
+#sobre-espaco h1{
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+#sobre-espaco p{
+    font-weight: 500;
+}
+/*Estilização da seção de "Formações"*/
+#formacoes-espaco{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 0 auto;
+    width: 60%;
+    max-height: 600px; 
+    background-color: var(--primaria);   
+    padding: 50px;
+    border: #ffecf7 solid 1px;
+    border-radius: 40px;
+}
+/*Estilização da lista de formações*/
+#formacoes-espaco ul{
+    align-self: flex-start;
+}
+#formacoes-espaco li{
+    margin: 9px;
+}
+#formacoes-espaco h1{
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+#formacoes-espaco p{
+    font-size: 13px;
+    color: var(--secundaria);
+}
+/*Estilização da seção de projetos*/
+#projetos{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0 auto; 
+}
+/*Estilização dos cards de cada projeto*/
+.projeto-espaco{
+    background-color: var(--primaria);
+    width: 350px;
+    height: 500px;
+    margin: 50px;
+    border-radius: 40px;
+    text-align: center;
+}
+.projeto-espaco p{
+    padding: 0px 30px;
+}
+/*Estilização dos links que contêm as imagens dos projetos*/
+#projetos a {
+    width: 300px;
+    height: 300px;
+    display: inline-block; 
+    margin: 20px;
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+#projetos a:hover {
+    transform: scale(1.03);
+}
+/*Estilização das imagens dos projetos*/
+#projetos img {
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+}
+/*Estilização da seção de contato*/
+#contato-espaco{
+    width: 50%;
+    height: 600px; 
+    background-color: var(--primaria);   
+    border-radius: 40px;
+    text-align: center;
+}
+/*Estilização do formulário de contato*/
+#contato-espaco form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#contato-espaco h1{
+    font-size: 28px;
+    margin: 28px 30px;
+}
+/*Estilização da área de inputs para nome e email*/
+#contato-espaco input{
+    min-width: 40%;
+    height: 35px;
+    margin: 5px;
+    padding-left: 10px;
+    border: 1.5px var(--secundaria) solid;
+    border-radius: 8px;
+}
+/*Estilização da área de texto para a mensagem*/
+#contato-espaco textarea{
+    width: 80%;
+    height: 280px;
+    margin-top: 20px;
+    padding: 10px;
+    border: 1.5px var(--secundaria) solid;
+    border-radius: 8px;
+    resize: none;
+}
+#contato-espaco button{
+    width: 100px;
+    height: 40px;
+    margin-top: 30px;
+    border-radius: 10px;
+    border: none;
+    background-color: var(--escuro);
+    color: var(--primaria);
+    font-weight: bolder;
+    transition: background-color 0.3s, transform 0.3s;
+}
+#contato-espaco button:hover{
+    background-color: var(--secundaria);
+    transform: scale(1.1);
+}
